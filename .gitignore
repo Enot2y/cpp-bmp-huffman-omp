@@ -1,0 +1,4 @@
+build/
+huffman_bench
+*_decoded*.bmp
+.vscode/
